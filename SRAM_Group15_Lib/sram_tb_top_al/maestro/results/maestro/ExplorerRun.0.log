@@ -1,10 +1,10 @@
 Starting Single Run, Sweeps and Corners...
 
-Current time: Fri Nov 13 14:23:49 2026 
+Current time: Mon Dec  7 04:05:46 2026 
 Best design point: 1
 Design specs: 
 	SRAM_Group15_Lib_sram_tb_top_al_1	corner	Nominal - 
-	Ptotal		148.6u
+	Ptotal		145.1u
 	t_write		Error	No
 	t_read		Error	No
 	p_vs_read		Error	No
@@ -15,4 +15,4 @@ ExplorerRun.0
 Number of points completed: 4
 Number of simulation errors: 0
 ExplorerRun.0 completed. 
-Current time: Fri Nov 13 14:35:16 2026 
+Current time: Mon Dec  7 04:06:48 2026 

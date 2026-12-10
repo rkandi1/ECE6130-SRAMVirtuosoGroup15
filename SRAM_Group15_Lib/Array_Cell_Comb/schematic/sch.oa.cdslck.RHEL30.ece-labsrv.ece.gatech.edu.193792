@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      rkandi3
+HostName                       ece-labsrv.ece.gatech.edu
+ProcessIdentifier              193792
+ProcessCreationTime_UTC        1796630681
+ProcessCreationTime_Readable   Mon Dec  7 03:04:41 2026 EST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /nethome/rkandi3/ECE6130_Updated/ECE6130_LAB/Cadence/SRAM_Group15_Lib/Array_Cell_Comb/schematic/sch.oa.cdslck.dirlck
+TimeEditLocked                 Mon Dec  7 03:07:33 2026 EST

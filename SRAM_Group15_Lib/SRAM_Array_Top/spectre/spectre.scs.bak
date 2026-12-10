@@ -1,0 +1,16 @@
+// "spectre" description for "SRAM_Group15_Lib", "SRAM_Array_Top", "spectre" 
+
+
+simulator lang=spectre
+include "/nethome/rkandi3/ECE6130_Updated/ECE6130_LAB/Cadence/pex_combined/SRAM_Array_Top.pex.netlist"
+subckt SRAM_Array_Top BLBM\<7\> BLBM\<6\> BLBM\<5\> BLBM\<4\> BLBM\<3\> BLBM\<2\> \
+        BLBM\<1\> BLBM\<0\> BLM\<7\> BLM\<6\> BLM\<5\> BLM\<4\> BLM\<3\> BLM\<2\> \
+        BLM\<1\> BLM\<0\> Clk Gnd S0 S0B S1 S1B S2 S2B S3 S3B VDD WL\<15\> \
+        WL\<14\> WL\<13\> WL\<12\> WL\<11\> WL\<10\> WL\<9\> WL\<8\> WL\<7\> \
+        WL\<6\> WL\<5\> WL\<4\> WL\<3\> WL\<2\> WL\<1\> WLIN0
+XPEX ( VDD WLIN0 Clk Gnd WL\<1\> WL\<2\> WL\<3\> WL\<4\> WL\<5\> WL\<6\> WL\<7\> \
+	   WL\<8\> WL\<9\> WL\<10\> WL\<11\> WL\<12\> WL\<13\> WL\<14\> WL\<15\> S0 \
+ 	   S1 S2 S3 S0B S1B S2B S3B BLBM\<0\> BLM\<0\> BLBM\<1\> BLM\<1\> BLBM\<2\> \
+       BLM\<2\> BLBM\<3\> BLM\<3\> BLBM\<4\> BLM\<4\> BLBM\<5\> BLM\<5\> BLBM\<6\> BLM\<6\> \
+       BLBM\<7\> BLM\<7\> ) SRAM_ARRAY_TOP
+ends SRAM_Array_Top
